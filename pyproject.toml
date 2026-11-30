@@ -1,0 +1,32 @@
+[build-system]
+requires = ["setuptools>=77"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "decide-then-render"
+version = "0.1.0"
+description = "Decide-then-Render (DtR): seed-faithful few-step sampling for text-to-image flow models"
+readme = "README.md"
+requires-python = ">=3.10"
+license = "Apache-2.0"
+license-files = ["LICENSE"]
+authors = [{ name = "Huiran Duan" }, { name = "Weilun Feng" }, { name = "Yuqi Li" }, { name = "Yingli Tian" }]
+dependencies = [
+    "torch>=2.4",
+    "diffusers>=0.37",
+    "transformers>=5.3",
+    "accelerate",
+    "sentencepiece",
+    "protobuf",
+    "pillow>=10.1",
+]
+
+[project.urls]
+Paper = "https://arxiv.org/abs/2611.30728"
+"Project page" = "https://duanhuiran.github.io/DtR"
+
+[project.scripts]
+dtr = "dtr.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["dtr*"]

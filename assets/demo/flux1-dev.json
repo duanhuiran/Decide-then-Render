@@ -1,0 +1,57 @@
+{
+ "examples": [
+  [
+   "Portrait",
+   "Portrait of a instagram model, face facing straight towards the camera, looking into the camera, man, smiling, chic modernist style, unsplach, I cant believe how beautiful this is",
+   49000128
+  ],
+  [
+   "Polo shirt",
+   "Ralph lauren polo shirt with rocket symbol instead of polo player",
+   49000653
+  ],
+  [
+   "Lemons",
+   "lemons on a lemon tree, watercolor, white background",
+   49000699
+  ],
+  [
+   "Bicycle",
+   "a vintage red bicycle leaning against a yellow wall with flowers",
+   2
+  ],
+  [
+   "Red fox",
+   "a red fox in fresh snow at dawn, soft golden light",
+   1
+  ],
+  [
+   "Ramen",
+   "a bowl of ramen with a soft-boiled egg, studio food photography",
+   1
+  ],
+  [
+   "Latte",
+   "a cup of coffee with latte art on a wooden table, morning light",
+   2
+  ],
+  [
+   "Cabin",
+   "a cozy wooden cabin by a lake at night under the northern lights",
+   0
+  ]
+ ],
+ "recorded": {
+  "prompt": "Portrait of a instagram model, face facing straight towards the camera, looking into the camera, man, smiling, chic modernist style, unsplach, I cant believe how beautiful this is",
+  "seed": 49000128,
+  "nfe": 4,
+  "nfe_label": "4 NFEs",
+  "race": {
+   "t_ref": 14.003830596004263,
+   "t_dtr": 1.2319915880070766,
+   "t_def": 1.220130526999128,
+   "dtr_name": "DtR"
+  }
+ },
+ "gpu": "NVIDIA RTX PRO 6000 Blackwell Workstation Edition"
+}
